@@ -1,0 +1,8 @@
+__pycace__/
+*.__pyc
+.DS_Store
+venv/
+.vscode/
+.idea/
+*.sqlite3
+.env
